@@ -35,18 +35,18 @@ It helps clarify who does what, reduces ambiguity, and supports coordination wit
 
 ## Included Materials
 
-### 📝 Templates  
+### Templates  
 A set of templates is provided to help users **define and adapt their own governance models**, including:
 - Template_Roles_Lifecycle_RACI.xlsx: Template for defining the roles, the lifecycle, and the RACI matrix. 
 - template_diagram_lifecycle_roles_resources.drawio.xml: Template of the diagram representing the lifecycle. To be used with draw.io  
 
 These can be customised to match the needs and context of different ontology projects.
 
-### 📋 Questionnaires  
+### Questionnaires  
 The questionnaires included in the repository support the definition and assessment of the governance and help collect feedback from practitioners.  
 They can also be reused by teams who want to assess or refine their governance strategies.
 
-### 📚 Use Cases  
+### Use Cases  
 The repository includes the documentation of **two use cases** (BME and STICS) where the framework is currently being applied.  
 Each case describes:
 - the domain and project context    
