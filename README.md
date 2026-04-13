@@ -46,8 +46,8 @@ These can be customised to match the needs and context of different ontology pro
 The questionnaires included in the repository support the definition and assessment of the governance and help collect feedback from practitioners.  
 They can also be reused by teams who want to assess or refine their governance strategies.
 
-### Use Cases  
-The repository includes the documentation of **two use cases** (BME and STICS) where the framework is currently being applied.  
+### Cases studies  
+The repository includes the documentation of **two case studies** where the framework is currently being applied.  
 Each case describes:
 - the domain and project context    
 - the documentation developed through the application of the framework
@@ -61,22 +61,10 @@ We welcome feedback and collaboration from the community!
 
 ---
 
-## Authors
-
-- [Lucía Sánchez González](https://github.com/LuciaSG99)
-- [María Poveda Villalón](https://github.com/mariapoveda)
-- [Oscar Corcho](https://github.com/ocorcho)  
-
----
 
 ## License
 
 This project is licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).  
 You are free to use, modify, and distribute the contents, provided that proper attribution is maintained and the license terms are respected.
-
----
-% ## How to cite this work
-
-% Lucia Sanchez-Gonzalez, Maria Poveda-Villalon, and Oscar Corcho. Ontology Governance Framework. November 2025. Available at [GitHub](https://github.com/oeg-upm/Ontology-governance-framework/tree/main).
 
 
