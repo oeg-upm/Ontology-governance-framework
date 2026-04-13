@@ -75,8 +75,8 @@ This project is licensed under the [Apache License 2.0](https://www.apache.org/l
 You are free to use, modify, and distribute the contents, provided that proper attribution is maintained and the license terms are respected.
 
 ---
-## How to cite this work
+% ## How to cite this work
 
-Lucia Sanchez-Gonzalez, Maria Poveda-Villalon, and Oscar Corcho. Ontology Governance Framework. November 2025. Available at [GitHub](https://github.com/oeg-upm/Ontology-governance-framework/tree/main).
+% Lucia Sanchez-Gonzalez, Maria Poveda-Villalon, and Oscar Corcho. Ontology Governance Framework. November 2025. Available at [GitHub](https://github.com/oeg-upm/Ontology-governance-framework/tree/main).
 
 
