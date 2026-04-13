@@ -1,0 +1,417 @@
+Element,FAIR-IMPACT,OBO,IOF,ETSI/SAREF,GOMO,FIBO,WikiData,EFSA,CROP,IVOA,INRAE,NFDI4Biodiv,EMBL-EBI,schema.org,ERA,PPDS
+General comments about its governance ,"Three principal components as backbone for their model: 1) conceptual framework, 2) Engineering methodology, and 3) Organizational Structure. All applied to three target groups: project-based initiatives, distributed SA development, and SA harmonisation initiatives. As additional information, they provide good practices for 18 aspects of the ontology lifecycle (naming convention, availability, documentation, etc.)","They called it principles but it is composed of a series of statements that also contains what they called ""Recommendations"" and ""Implementation"" (guidelines). It also contains examples, and ""criteria review"" a method to validate automatically that principle with their tool.",They called it principles but it is composed of a series of statements that also contains standards (requirements) and guidelines (implementation),"Governance focused on the different ontology modules. Except the principles, all guidelines, roles and standards are in this document: https://www.etsi.org/deliver/etsi_ts/103600_103699/103673/01.02.01_60/ts_103673v010201p.pdf 
+There is a section focused on Roles and their responsability (section 5), and sections 6-9 are a mixed between guidelines and standards to use in the workflow of the projects. ",Only available the definition of principles and standards. focused on the BASF community,"The called it ""Principles of best practices for FIBO"". apparently it contains a series of guidelines (that also contains standards/requirements), principles and a set of quality standards. 
+",Their governance is mostly guidelines and roles,"Instead of principles and requirements, they have ""policies"", ""Standards Operating Procedures"" and ""Working instructions""",More focused on guidelines and good practices to assure quality of the data annotation,Focused on standards and good practices. https://www.ivoa.net/documents/DocStd/20170517/,"No governance model found. Only information coming from FAIR IMPACT workshop and in their web page (in french: https://vocabulaires-ouverts.inrae.fr/questions-reponses/#FAQ-thesaurus) 
+
+ciclo de vida: https://vocabulaires-ouverts.inrae.fr/cycle-de-vie-dune-ontologie/",No governance model found. Only information coming from FAIR IMPACT workshop,No governance model found. Only information coming from FAIR IMPACT,"Instead of mentioning formally governance, a set of explanations on ""how we work"" is provided. ","Only defined a set of governance principles. However, they are not published. ","Only defined a set of governance principles. However, they are not published. 
+"
+Principles,"For scenario 1) SA project-based
+Initiatives: Where applicable, follow existing principles (e.g., OBO, FAIR, LOT, 5 Star Data).
+For scenario 2) Distributed SA development and support-based Initiatives: Inform the community about existing principles and provide guidelines for establishing them.
+For scenario 3) SA harmonisation Initiatives: Define clear principles and provide infrastructure to support the community or organisation toward its goals and objectives for managing SA.","P1) Open
+P2) Common format
+P3) URI/Identifier Space
+P4) Versioning
+P5) Scope
+P6) Textual Definitions
+P7) Relations
+P8) Documentation
+P9) Documentted Plurality of Users
+P10) Commitment to Collaboration
+P11) Locus of Authority
+P12) Naming Conventions
+P13) Notifications of changes
+P16) Maintenance 
+P20) Responsiveness
+
+Principle Review Process: https://obofoundry.org/docs/PrinciplesReviewWorkflow.html","P2) IOF Ontology Architecture
+P3) Common Representations
+P4) Open Availability and Copyright
+P5) Scope and Context
+P6) Modularity
+P7) Ontological Considerations:
+    P7.1.Ontological Commiment 
+    P7.2. Semantic parsimony and explicitness
+    P7.3. Context neutrality
+    P7.4. Roles
+P8) Foundational Ontology Use
+P9) Documentation
+P10) Textual definitions
+P11) Identifiers and naming conventions
+P12) IRI and Identifiers Space 
+P13) Versioning 
+P14) Maintenance
+P15) Contributed Ontologies - Use 
+P16) Collaboration
+
+
+","P1) Reuse and aligment of concepts and relationships that are defined in existing datasets.
+P2) Modularity to allow separation and recombination of different parts of the ontology depending on specific needs.
+P3) Extensibility to allow further growth of the ontology.
+P4) Maintainability to falicitate the process of identifying and correcting defects, accommodate new requirements, and cope with changes in (parts of) SAREF. ","P1) BASF ontologies MUST be FAIR
+P2) BASF ontologies MUST be available to the BASF Community
+P3) Access to BASF ontologies MUST be governed by access rights and security policies
+P4) The different versions of BASF ontologies MUST persist over time
+P5) BASF Ontologies MUST include human-readable documentation
+P6) BASF ontologies SHOULD be modularized
+P7) BASF ontologies MUST have a community","Called ""Overarching Principles"" inside the section ""Conceptual Modeling Approach"":
+P1) Our ontologies, including all reference data and examples that have 'Release' level maturity, must be provably logically consistent using multiple OWL 2 compliant reasoners.
+P2) We are also committed to reusability and understandability, and, to the degree possible, we maintain unique naming (labeling) of ontology elements, even though the OWL language does not require it.
+P3) FIBO is polyhierarchical and designed to support both multiple inheritance and multiple classification.
+P4) FIBO is intended to be mapped and reused with other linked data and ontologies. Having said this, because it is also an international standard, we will not import or reuse any externally developed ontology that is not itself a standard and/or that is not logically consistent.
+
+
+","Their governance is mostly guidelines and roles, but at the Introduction page, they state that Wikidata is:
+- Free: The data in Wikidata is published under the Creative Commons Public Domain Dedication 1.0, allowing the reuse of the data in many different scenarios. You can copy, modify, distribute and perform the data, even for commercial purposes, without asking for permission.
+- Collaborative: Data is entered and maintained by Wikidata editors, who decide on the rules of content creation and management. Automated bots also enter data into Wikidata.
+- Multilingual: Editing, consuming, browsing, and reusing the data is fully multilingual. Data entered in any language is immediately available in all other languages. Editing in any language is possible and encouraged.
+- A secondary knowledge base: Wikidata records not just statements, but also their sources, and connections to other databases. This reflects the diversity of knowledge available and supports the notion of verifiability.
+- Collecting structured data: Imposing a high degree of structured organization allows for easy reuse of data by Wikimedia projects and third parties, and enables computers to process and “understand” it.
+- Support for Wikimedia wikis: Wikidata assists Wikipedia with more easily maintainable information boxes and links to other languages, thus reducing editing workload while improving quality. Updates in one language are made available to all other languages.
+- Anyone in the world: Anyone can use data from Wikidata to build their applications and services.",No principles defined,"Not found. Only mentioned: curation principles; and ""The general principles underlying data governance are integrity, transparency, accountability and ownership, stewardship, standardization, change management and a robust data audit. "" They try to follow OBO principles, although no fully compliance. ",Not found. ,Not found.,Not found. (in FAIR IMPACT mentioned they try to follow principles such as the OBO one),Not found. (in FAIR IMPACT mentioned they try to follow OBO),Element not found. ,Element not published,Element not published.
+Standards/Requirements,"For scenario 1) SA project-based Initiatives: Adopt common standards and
+specifications to ensure a high level of quality.
+For scenario 2) Distributed SA development and support-based Initiatives: Set the baseline standards across communities to facilitate the quality evaluation of SA.
+For scenario 3) SA harmonisation Initiatives: Adhere to expected standards and specifications, contribute to them and define new ones as needed.","Not element standard mentioned explicitly, but ""Requirements"" found inside the principles: 
+P1) Open
+    For ontology providers: OBO Foundry Ontologies MUST EITHER be released under a Creative Commons Attribution 3.0 Unported (CC BY 3.0) license or later (e.g. Attribution 4.0 International (CC BY 4.0), OR released into the public domain under Creative Commons CC0 1.0 Public Domain Dedication (CC0 1.0). The license MUST be clearly stated using the http://purl.org/dc/terms/license property followed by the URL representing the license (e.g. https://creativecommons.org/licenses/by/3.0/) in the ontology file (OWL example).
+    For ontology re-use: Looks more like guidelines than standards. 
+P2) Common format: All ontologies MUST have at least one OWL product whose name corresponds to the registered prefix. The official OWL PURL for the ontology MUST resolve to a syntactically valid OWL file using the RDF-XML syntax.
+P3) URI/Identifier Space: Each ontology MUST have a unique IRI in the form of an OBO Foundry permanent URL (PURL). Namespaces MUST be approved by the OBO Foundry Operations Committee.
+P4) Versioning: Each official release MUST have a unique version IRI that resolves to the specific ontology artifact indicated. If a date-based version identifier is used, it MUST conform to ISO-8601. 
+P5)Scope: No standards seen.
+P6)Textual definitions: MUST be unique within an ontology (i.e. no two terms should share a definition) and be written in English. Textual definitions SHOULD follow Aristotelian form (e.g. “a B that Cs” where B is the parent and C is the differentia), where this is practical.
+P7) Relations: MUST reuse relations already declared in the RO. 
+P8) Documentation:  Principle in reviewing process. 
+P9) Documented Plurality of Users: Use indicators to demonstrate that the ontology is been used by the community (citations in papers, issues trackers, OntoBee portal ""also appears in"", OBO Dashboard page) 
+P10) Commitment To Collaboration: No standards identified. 
+P11) Locus of Authority: A primary contact person MUST be assigned. The name, email address and GitHub username of the contact person MUST be provided when requesting to register with OBO.
+P12) Naming conventions: Principle in reviewing process.
+P13) Notification of Changes:  Ontology owners SHOULD, in accordance with this principle, pre-announce changes to a primary group of users who actively monitor the ontology and its changes. Kind of changes that must be announced: Planned obsoletions, and Major hierarchy rearragements. 
+P16) Maintenance: No standards identified. 
+P20) Responsiveness: Ontology developers MUST set up a public mechanism to track community requests and suggestions (collectively, “issues”), and SHOULD aim to respond within 2-5 working days.
+","OAGI (IOF) uses connectSpec, which conforms to ISO 15000-5 and ISO 5054-1. also, as in OBO, the standards are found inside the principles.
+P1) Introduction
+P2) IOF Ontology architecture: No standards identified.
+P3) Common representations: An IOF Ontology MUST have a natural language representation. An IOF Ontology MUST be available in a machine-usable standard formal representation language.
+P4) Open Availability and Copyright: Distinguishes between:
+- Ontology developers: IOF ontologies must be copyrighted under the accepted IOF copyright license as defined by the IOF Governance Board. The license must be clearly stated in the ontology file using a ‘CopyrightLicense’ annotation or relation.
+- Ontology or term re-use: The original source of an ontology must be credited according to the terms specified in the Copyright License of the ontology. After any external alterations to an ontology, the ontology MUST NOT be redistributed under the same name or with the same ontology IRI. 
+P5) Scope and context: The scope of an ontology should be sufficiently small to support modularity. The scope of an ontology and its context must be clearly stated. The statement should be brief and free of jargon. The scope statement must appear in any manifestation of the ontology.  The dependence on other ontologies must be made explicit. Use cases can be used as an adjunct to the required textual description and may be an aid in describing the context of an ontology. The content of the ontology should stay within the confines of its stated scope. The name of an ontology should be appropriate to the scope of the ontology.
+P6) Modularity: IOF ontologies should strive to be modular
+P7) Ontological considerations: 
+        P7.1) Ontological commitment: No standarnds seen 
+        P7.2) Semantic parsimony and explicitness: The term or expression used for the identifier or label of a notion must not have expected semantics beyond that of its natural language definition and stated scope of the ontology. 
+        P7.3) Context neutrality: Notions in an ontology should be represented in a context-neutral fashion. If a notion is valid in multiple contexts, then characteristics or constraints used to define or distinguish that notion should be valid across all those multiple contexts. (REQUIREMENT?)
+        P7.4) Roles: A Role type should be used to distinguish a term or entity if it bears temporally or situationally dependent characteristics which are used as a means for classification. (Requirement or guideline?)
+P8) Foundational ontology use: Each IOF ontology will be ontologically consistent with the selected IOF Foundational Ontology. As of 2019 the foundational ontology selected by the IOF is Basic Formal Ontology (BFO) 2.0. Use of a foundation ontology shall not impede use of IOF ontologies
+P9) Documentation: (Rephrase) At least two types of documentation is required (entire ontology documentation and per-notion documentation), in two ways (embedded documentation and external documentation). List provided in guidelines. 
+P10) Textual definitions: Every class (i.e., unary relation) term MUST be accompanied by a textual (natural language) definition. Textual definitions should be unique. Relations (bi and n-ary) relations may be accompanied with a (natural language) textual definition or description of intent. To avoid ambiguity, notions should be defined so that their intended interpretations within the context of the ontology is clear to a human reader and devoid of implicit semantics.
+P11) Identifiers and naming conventions: It seems that the requirements and guidelines are mixed:
+        - Write class or unary relation identifiers using natural language terms or phrases in Upper_Camel_Case.
+        - Identifiers should be created so as to be unambiguous and not need to look at parent terms
+        - Class or unary relation identifiers MUST represent their location in the taxonomy.
+        - Write binary relation identifiers using natural language words starting with a verb (e.g., hasRole, inheresIn) unless a single verb conveys the intent of the relation e.g., bears.
+        - Acronyms and Abbreviations should NEVER be used for identifiers. 
+        - Identifiers and labels must be unique within an ontology and among IOF ontologies.
+        - Identifiers and primary/internal labels are not expected to be used for Human Machine Interface (HMI) display in applications.
+        - Use a unique annotation or relation (e.g., rdfs:label) for the primary [internal] natural language label
+        - Include exactly one primary label for every represented entity (e.g., class, relation)
+        - Make the primary [internal] labels to be as unambiguous as possible: Mirror the word(s) used in the identifier of the entity.
+P12) IRI and Identifier space: Each term (i.e., class and relation in OWL) in an IOF ontology must have a unique IRI. The ID-space must be registered with the IOF library in advance. Identifiers alpha-numeric that are not NL terms are not allowed. 
+P13) Versioning: It seems that the requirements and guidelines are mixed: A date indicating when an IOF ontology is made available to the public shall be used as its version identifier. The version of any dependent ontologies (i.e., explicitly included ontologies) must be made explicit.
+P14) Maintenance: Each domain board must provide a public change request and resolution mechanism.
+P15) Contributed Ontologies – Use: No standards found. 
+P16) Collaboration: No guidelines found. 
+","In the file ETSI TR 103 608 there are described 2 types of requirements: General requirements (REQ) and Requirements for the publication of the SAREF Ontology on the portal:
+A) General requirements:
+R.REQ1. The ontologies should be valid OWL ontologies, and satisfy the best practices for OWL documents as defined in [i.16] , clause 3.
+R.REQ2. Each ontology should be versioned, using the mechanism described in [i.16], clause 3.3
+R.REQ3. The ontologies should rely on the importing mechanism described in [i.16], clause 3.4, when appropriate.
+R.REQ4. The ontology should be accessible by looking up its IRI.
+R.REQ5. IRIs should not change, and should conform to the Semantic Web standard [i.13] and [i.14].
+R.REQ6. The set of terms defined by an ontology should be defined in the namespace of the ontology.
+R.REQ7. The description of a concept should be accessible by looking up its IRI [i.15], item 3.
+R.REQ8. The ontologies should satisfy the best practices for linked vocabularies [i.17].
+R.REQ9. Different representations of an ontology should be served depending on what is requested for [i.13]. It should be possible to obtain representations of the ontology using common ontology engineering tools.
+REQ10. A reference to SAREF and each of its extensions should be accessible from the SAREF portal.
+
+B) Requirements for the publication of the SAREF ontology on the portal 
+R1. Different ontology documents with different versions
+R2. Namespace and IRIs (looks more like guidelines)
+R3. Requirements for usability and referencing","S1) Naming convention
+S2) Valid ontology formats
+S3) OWL Ontology metadata
+S4) OWL class and property mandatory metadata
+S5) Obsoleting OWL entities
+S6) IRI structure
+S7) Ontology version control repository structure
+S8) Ontology version numbering
+S9) Documentation:
+S10) Ontology diagram notation
+","Requirements and guidelines are mixed, there are in the same section. 
+R1. Use Case development: every ontology element (i.e., class, property, and definitional individual) should be used in at least one competency question in at least one use case. Modifications of any ontology element should also be related to at least one competency question in at least one use case. New ontologies, including any community submissions, should not be integrated unless they are grounded in (or support, in the case of higher-level concepts) at least one use case. FIBO use cases must have a description, summary, usage scenarios, diagrams, and CQs. 
+R2. Terminology work: FIBO follows ISO 704 and ISO 1087. Minimal metadata for every ontology element (label, definition and explanatory notes). Definitions should follow ISO 704 recommendations for good definitions. 
+R2.1. Ontology Header Information: FIBO is expressed in RDF, RDF(s), and OWL2. It is in RDF/XML format. The header of the ontology must include a set of information: entity declarations, NS declarations, ontology iri (and version iri), label, abstract, licence, content language, copyright statement, dependencies with other ontologies, abbreviation and file name, imports statement, change notes, maturity level.
+R2.2. FIBO standard IRI format:   For FIBO the basic pattern for non-versioned resource IRIs is https://spec.edmcouncil.org/fibo/ontology/<domain abbreviation>/<module>/.../<module>/<ontology name>/<resource name>, embedded versionIRIs is https://spec.edmcouncil.org/fibo/ontology/<domain abbreviation>/YYYYMMDD/<module>/.../<module>/<ontology name>/, and the ns prefix is fibo-<domain abbreviation>-<module abbreviation>-...-<module abbreviation>-<ontology abbreviation>
+R2.3. Capturing Terminology for the Body of an Ontology: We cross-reference the terminology with government glossaries, standards glossaries, and other sources to the degree possible in order to ensure that our resulting terminology is representative. When those sources are from government references or standards, such as ISO standards, we include a reference to the source wherever possible. A generic template for capturing terminology and related annotations can be found described in depth in Chapter 4 of the Ontology Engineering. 
+R2.4. Naming and Labeling Conventions: FIBO enforces both unique labels and unique names conventions, even across namespaces. There should be no special characters and no abbreviations in names. Every class, property, and individual must have a label, at a minimum, with additional annotations. In NL and in english. No duplications between resources. Labels in lower case. (then specifications for classes, properties and individuals). 
+R2.5. Definitions: every element must have a skos:definition, which must be ISO 704 conformant, and the names must not be used in the definition itself. With annotations indicating the source. 
+R2.6. Additional annotations: No requirements?
+","Their requirements are focused towards the organization and initiative, more than to the resource itself: https://meta.wikimedia.org/wiki/Wikidata/Notes/Requirements
+Wikidata will be a Wikimedia project, eventually maintained and operated by the Wikimedia Foundation. This mandates that Wikidata will follow the principles and guidelines of the Wikimedia movement.
+The software to run Wikidata will be developed under an Open Source license, and will depend only on software that is Open Source.
+The setup for Wikidata should blend into the current Wikimedia Foundation infrastructure as easily as possible. This means that we should fit into the same dumping, backup, and operations infrastructure as far as possible. This mandates that we use MediaWiki, PHP, MySQL, etc.
+The content in Wikidata will be made available under a free license.
+The content in Wikidata will be exported using free standard formats.
+The success of Wikidata is not measured by the amount of data it stores, but by the creation of a healthy community and its usefulness for Wikipedia and other applications.
+Wikidata will not be about the truth, but about statements and their references. These can be contradictory.
+Wikidata will be fully internationalized, and available in all the languages of the Wikimedia projects.
+The expressiveness of Wikidata will be limited. There will always be examples of knowledge that Wikidata will not be able to convey. We hope that this expressiveness can increase over time.
+The developers of Wikidata do not decide on the content of Wikidata, just like the developers of MediaWiki do not decide on the content of Wikipedia. They can also be editors to Wikidata, but they do not get special rights within the community.
+",No standards or requirements formally defined,Element not found,https://www.ivoa.net/documents/index.html,"Criteria for integrating concepts into the Thesaurus:
+The editorial committee defined a number of criteria:
+
+The concept to be added must be related to an object of study or a research method of interest to the Institute.
+The concept must be new in the thesaurus. If a concept designated by a synonymous term is already present, this concept will be added.
+The concept should be used within one or more communities (scientific, practical, etc.) – for example, one can check the number of occurrences in an open archive like HAL, in a search engine, etc.
+The proposed terms must precisely define the concept.
+Ideally, a definition will help to assess the relevance of the concept. 
+",Element not found,Element not found. ,Element not found. ,Element not published,Element not published.
+Methodology/Good practices/Guidelines,"For scenario 1) SA project-based Initiatives: Consider good practice and guidelines
+For scenario 2) Distributed SA development and support-based Initiatives: Guide the community to existing recommendations and guidelines.
+For scenario 3) SA harmonisation Initiatives: Create comprehensive recommendations, implementation guidelines and examples for different aspects of the SA ","It seems that the guidelines are in the ""Recommendations"" and ""Implementation"" section: 
+Inside the principles there is a Recommendation and Implementation section
+P1) Open: Recommendations on what license use. Implementation section on how add the license in the ontology (for developers and re-users)
+P2) Common format: Use ROBOT for the convertion of formats. Tutorial on protege: https://ontology101tutorial.readthedocs.io/en/latest/StartingProtege.html
+P3) URI: The ontology namespace MUST be unique; that is, it MUST NOT be in current use or have been used in the past. The primary IRI for an OBO ontology IRI MUST have the following format: https://purl.obolibrary.org/obo/$namespace.owl
+P4) Implementation on how to specify the version of the ontology.
+P5) Scope: The domain (scope) covered by the ontology should be clearly stated. Out-of-scope terms should be placed within a separate module that can be imported/exported as a single unit. 
+P6) Textual definitions: Textual definitions should be identified using the annotation property: ‘definition’ http://purl.obolibrary.org/obo/IAO_0000115. The source of the definition should be provided using the annotation property ‘definition source’ http://purl.obolibrary.org/obo/IAO_0000119, or as an axiom annotation on the definition assertion.
+P7) Relations: developers should monitor the state of the RO relations they use.
+P8) Documentation: Principle in reviewing process. 
+P9) Documented Plurality of Users: The ontology developers MUST provide links/citations to publicly available evidence of use within your ontology metadata file 
+P10) Commitment To Collaboration:(Found in the criteria for review) Ontology developers must document their attempts at an open dialog with OBO Foundry members, for example by attempting to ascertain if there are other possible ontologies in (or overlapping) the domain of interest. Such documentation can be a simple pointer to an e-mail thread on the OBO discuss list. 
+P11) Locus of authority: The contact email MUST NOT be a mailing list. The GitHub account MUST be for the individual designated as the locus of authority. Have a metadatafile in the GitHub with their information. 
+P12) Naming conventions: Principle in reviewing process.
+P13) Notification of Changes: a list of possible avenues for notification is given (minimum 7 days in advance)
+P16) Maintenance: Ideally, the maintainer of an ontology SHOULD actively monitor for any changes in scientific consensus, but–at a minimum–the maintainer MUST respond to requests from the community pointing out such changes in accordance with the Responsiveness principle.
+P20) Responsiveness: Have a issue tracker, a guideline for contributions and a discussion forum (optional)
+
+They also have what they called ""Standard Operating Procedures"": https://obofoundry.org/docs/SOP.html#ROOM
+","P1) Introduction
+P2) IOF Ontology architecture: No guidelines found
+P3) Common representations: (found in implementation but sounds like standard) An IOF Ontology MUST be available in RDF/XML format, and may be available also in: Common logic, OWL/OWL2 concrete syntax, Turtle
+P4) Open Availability and Copyright: Distinguishes between:
+- Ontology developers: IOF Ontologies MUST specify the CopyrightLicense (i.e., reuse constraints) using the annotation dcterms:license in any publicly released OWL version of the ontology. IOF Ontologies that host terms developed by an external group (but which are not part of an existing IOF ontology) MUST credit the external group.
+- Ontology re-users: For individual terms --> The attribution method for individual terms reused from another ontology is via use of their original IRI or identifier. For full ontology --> The attribution method for importing an entire ontology in OWL is simply to import the ontology without modification.
+P5) Scope and context: In OWL ontologies the following annotation should be used. dcterms:abstract – <description of scope and/or context>
+P6) Modularity: Modularity may be achieved in several ways --> Having an initial well defined and constrained scope of domain coverage, Applying the principle of minimal ontological commitment (see section 8.1), Create only conservative extensions as needs arise, Refactor to arrive at a more appropriate scope for an ontology 
+P7) Ontological considerations: 
+	P7.1) Ontological commitment: No guidelines found
+	P7.2) Semantic parsimony and explicitness: A brief example on how to write the terms of a class is given. 
+	P7.3) Context neutrality: No guidelines found
+	P7.4) Roles: No guidelines found?
+P8) Foundational Ontology Use: For each publicly released IOF ontology there shall be two versions. One version shall explicitly import and use the IOF’s selected foundational ontology. The other version shall include sufficient information to able to create a mapping from the ontology to the IOF’s selected foundational ontology (e.g. using annotations). (?????)
+P9) Documentation:
+	A) Embedded documentation: it addresses the overall ontology and each of the notions represented. Provided list of minimum documentation per each one. 
+	B) External documentation: additional information not embedded in the ontology itself. Such as: use cases, diagrams, CQ, queries, tools, user guides...
+P10) Textual definitions: No guidelines found. 
+P11) Identifiers and naming conventions: It seems that the requirements and guidelines are mixed
+P12) IRI and Identifier space:  The IRI should be constructed from a base IRI, a prefix that is unique within the IOF and a local identifier
+P13) Versioning: It seems that the requirements and guidelines are mixed.
+P14) Maintenance: the maintaining Domain Board of an ontology should actively monitor for any changes in domain consensus, but at a minimum, the maintaining Domain Board needs to be responsive in a timely manner (less than 3 months) to requests from the community pointing out such changes in consensus. 
+P15) Contributed Ontologies – Use: The ontology developers should provide links/citations to evidence of use.
+P16) Collaboration: No standards found.  ","In the file ETSI TR 103 608 there are described the following guidelines:
+G1. Naming convention
+G2. Metadata
+G2.1. Ontology metadata
+G2.3. Term metadata
+G3. Reusing existing ontologies
+G3.1. Direct import
+G3.2. Reusing terms of existing ontologies
+G3.3. Alignment ",Element not published.,"G1. Use Case development: Template for use case in FIBO (link broken)
+G2. Terminology work: We recommend and are using ISO 704 for FIBO primarily because the principles it defines help ensure the consistency and quality of our definitions.
+G2.1. Ontology Header Information: No clear distinction from requirements 
+G2.2. FIBO standard IRI format: No clear distinction from requirements 
+G2.3. Capturing Terminology for the Body of an Ontology: A generic template for capturing terminology and related annotations can be found in Chapter 4 of the Ontology Engineering book referenced above.
+G2.4. Naming and Labeling Conventions: No clear distinction from requirements.
+G2.5.Definitions: No clear distinction from requirements (see above)
+G2.6. Additional annotations: Some of the more common annotations we use, in addition to the annotations we use in the header of an ontology, include: cmns-av:adaptedFrom - to link to or describe a source that was used as input to the development of a definition, relationships, logical axioms, or other information about an element (class, property, individual), from the FIBO annotation vocabulary, cmns-av:explanatoryNote - to extend a definition with information relevant to the nature of an element, from the FIBO annotation vocabulary, usageNote - to provide additional details about how an element should be applied or used, from the FIBO annotation vocabulary, skos:example - to enumerate relevant examples, from SKOS, cmns-qtu:describesActualExpression - to provide an equation that would be applied in a rule using the relevant elements defined in the ontology, from the FIBO Analytics ontology in FND Utilities. 
+","Their governance is very much based on guidelines for the comunnity, depending on the rol and the use:
+- Guidelines for notability
+- Guidelines for development
+- Guidelines for descriptions
+- Guidelines for aliases
+- Guidelines for sourcing statements
+ - Guidelines for Qualifiers
+- Guidelines for linking and updating Authority control
+- Guidelines for sitelinks
+- Guidelines for using property constraints",https://efsa.onlinelibrary.wiley.com/doi/pdfdirect/10.2903/sp.efsa.2024.EN-9119,Yes: https://cgspace.cgiar.org/handle/10568/110906,https://www.ivoa.net/documents/index.html,"Guidelines for authors, licensing, 
+
+Guidelines for formats:
+All open formats are accepted. In fact, it all depends on the level of compliance with the FAIR principles you aim for to make your vocabulary (more or less) reusable.
+
+There are no restrictions on referencing or hosting a resource on Recherche Data Gouv. All formats and serializations are accepted: text, CSV, RDF/XML, OWL, OBO, SKOS, etc.
+
+For publication on a portal like Agroportal, OWL, SKOS, OBO and UMLS formats are accepted.
+
+Loterre accepts files in extended SKOS, which associates with the SKOS standard a number of categories belonging to other formats or languages ​​(SKOS-XL, Dublin Core, Isothes, OWL, RDFS, etc.).
+
+For publication in the DipSO Triple store, an RDF format file with URIs in the domain http://opendata.inrae.fr/ is required.
+
+VO@INRAE ​​can advise and assist you in transforming your files into the appropriate format.
+
+
+Guidelines for contributions:
+
+All users of the INRAE ​​Thesaurus can propose improvements (adding concepts, synonyms, definitions, alignments, collections, or microthesauri). Requests from INRAE ​​users or related to the operation of INRAE ​​applications are given priority. Other requests are acceptable provided they meet the needs of INRAE ​​users.
+
+Requests for changes can relate to one or more concepts. For more substantial requests, it is possible to send a list in a file or to set up a collaborative project between the requester and the editorial committee. 
+
+You can submit your request via the contact form or by simple email to thesaurusINRAE[AT]inrae.fr. 
+
+
+As a subject specialist,  you can suggest sources of definitions to contribute to the INRAE ​​Thesaurus, or definitions you have produced yourself or that come from a project or publication to which you contributed. Contact the committee that will review your proposals.
+
+Submit your definitions to the INRAE ​​Thesaurus. This way, they will always be available online for reference or integration into applications, websites, etc.",Element not found,Element not found. ,Element not found. ,Element not published,Element not published.
+Roles&Responsabilities,"Three categories of roles: 1) Governing roles, 2) Intermediate roles, and 3) Participatory roles.
+
+For scenario 1) SA project-based Initiatives: 
+1. Governing roles: Decision makers and executors play a crucial role, with particular
+attention to technical support from individuals involved in the SA's development and curation. However, the orchestrators who oversee the effective implementation of these decisions may be engaged in other activities or dedicated solely to this task.
+2. Intermediate roles: Specialists, external or internal, and service-enabling actors provide the most essential intermediary roles. The outreach coordinators are optional.
+3. Participatory roles: The managers and contributors directly provide uploads of new SA.
+
+For scenario 2) Distributed SA development and support-based Initiatives:
+1. Governing roles: Decision making and orchestration are activities that are primarily conducted by the same individuals who facilitate the coordination of procedures. As for the executors, they are mainly the specialists involved in
+the curation process.
+2. Intermediate roles: Key roles are provided by the specialists, who are usually part of the community, and the outreach coordinators play an optional role.
+3. Participatory roles: The managers and contributors primarily undertake
+this part, but it can also be managed by an additional project investigator associated with the community.
+
+For scenario 3) SA harmonisation Initiatives:
+1. Governing roles: Complete decentralisation among the governing stakeholders,
+with particular emphasis on the orchestrators activity, which is explicitly described and has formal procedures in place.
+2. Intermediate roles: Infrastructure providers play a critical intermediate role by maintaining the technical infrastructure and harmonising connections with multiple services. While the outreach coordinators appear optional, its role is essential in providing additional support to users.
+3. Participatory roles: The managers and contributors directly provide uploads of new SA.","The roles are only mentioned, not defined (excep few cases. See):
+- Ontology developer
+- Ontology owner: The owners of the ontology should strive to provide as much documentation as possible. 
+- Ontology maintainer: the maintainer of an ontology SHOULD actively monitor for any changes in scientific consensus, but--at a minimum--the maintainer MUST respond to requests from the community pointing out such changes in accordance with the Responsiveness principle.""
+- Ontology provider
+- Domain expert
+- Users / Ontology consumers
+- Stakeholders
+
+In the Training course there are more roles defined!: https://oboacademy.github.io/obook/getting-started/
+
+https://obofoundry.org/roles/overview --> Roles but focused on the management of OBO foundry","Only mentioned two tasks for two roles, but none defined (See)
+- Governance board
+- Ontology developers
+-Technical board
+- Domain board
+- Ontology maintainer / maintaining domain board
+- Stakeholder
+
+Organization: https://oagi.org/pages/iof-charter","All roles (classified in different categories) and responsabilities defined:
+A) Steering actors: 
+- Steering board member
+B) Development actors:
+- Project leader
+- Ontology developer
+- Reviewer
+- Validator
+-Domain expert
+C) Community actors:
+- Contributor
+- Ontology users 
+- Interested party
+- Project proposer
+",Element not published.,"Only found that the ontology is developed and mantained by the  Object Management Group and  Enterprise Data Management Council (EDM Council).
+
+UPDATE: Roles (or groups) here https://spec.edmcouncil.org/fibo/page/community ","With tasks indicated
+- Administrators
+- Bureaucrats
+- CheckUser
+- Oversight
+- Property creators","- Conceptual modeller: Creates and extends the conceptual model. Responsible for analysing and designing the entities and their relationships in terms of a conceptual model, that will lead to the creation or extension of an ontology. It is important that they are specialized or that they collaborate with domain experts. This role is responsible for representing abstract ideas and concepts of a specific domain into concrete entities. Tools and techniques for producing conceptual model: UML diagram, mind maps, and other high-level view-oriented representations. Another tasks of this actor is to perform the requirements analysis by collaborating with the stakeholders of the domain in order to understand their needs and create a set of competency queries that will be answerable by the ontology. 
+- Ontology developer: Implements the ontology using tools. This actor implements the ontology according to the conceptual model, and needs to have expertise in the existing ontology engineering tools. They use the conceptual model of an ontology as input and produces the formal representation of the ontology using well-defined languages (RDFS or OWL). The result of this will be the description of an ontology in a strutured and standarized form that can be exchanged and futher disseminated. The implementation of an ontology can include additional activities such as the creation of visualizations, documentation, etc. 
+- Ontology user: Uses the ontology. This actor can be any user that uses the ontology, e.g., for a specific need, for performing an analysis, etc. Concerning users that are experts in ontologies and query languages such as SPARQL, they can write such queries for retrieving the information expressed through the ontology. On the contrary, for the non-familiar users, interactive information access services should be created (e.g. query builders and browsing systems). 
+- Ontology custodian: Responsible for the evolution of ontology and its documentation publishing, organizing of activities, comunicating with external users, etc. They ensure the availability of the ontology when it is requested, the colletion of requests for resolving issues and extensions to the ontology, the quality of the ontology, especially as it evolves as well as its dissemination. 
+","Only a few roles with some tasks defined:
+- CROP science community
+- Lead institute
+- Curator
+- Expert group
+- Contributors
+- Curator Committee ","-Committees: Executive Committee; Standing Committee on
+Science Priorities (CSP); Standing Committee on Standards &
+Processes (SCSP); IUA-IVOA Liaison Committee (IILG)
+-Groups: Technical Coordination Group (TCG); Working groups
+(WGs); Interest group (IGs); Media Group","A dedicated editorial committee ensures the maintenance and evolution of the thesaurus: It receives and processes user requests and initiates enhancement projects;
+He is responsible for ensuring compliance with the writing rules and adapting the thesaurus to the needs of users;
+It supports the integration of the thesaurus into information systems and trains users in its use.",Element not found. ,Element not found. ,Element not found. ,Element no defined,Element not defined
+Quality Standards,"Here called ""Quality control"". 
+
+For scenario 1) SA project-based Initiatives: Adopt software engineering
+practices (e.g., implementing version control systems) and use ontology validators and evaluators
+For scenario 2) Distributed SA development and support-based Initiatives: Guide the community in using software engineering practices and quality evaluator tools throughout the different stages of the SA lifecycle. Develop pipelines and tests tailored to the specific needs of the community.
+For scenario 3) SA harmonisation Initiatives: Integrate the infrastructure with quality evaluator tools. Develop (openly) available quality control processes, tests, and tools for validating the implementation of principles and standards defined across the community or organisation.","P1) Open: The ontology must have a license that is equivalent to or less restrictive than CC-BY
+P2) Common format: The ontology MUST be available in RDF/XML format.
+P3) URI: The ontology namespace MUST be registered following the procedures outlined within the OBO Foundry membership requirements and technical details document. In addition, the ontology IRI MUST follow the format explained.
+P4) Versioning: The released ontology MUST have a version IRI. The version IRI MUST use a date format (NS/YYYY-MM-DD/ontology.owl) OR use a semantic versioning format (e.g., NS/NN.n/ontology.owl). The version IRI MUST resolve to an ontology artifact that is associated with the same version identifier as used in the version IRI.
+P5) Scope: A scope (‘domain’) MUST be declared in the registry data, and terms from the ontology have to fall within that scope.
+P6) Textual definitions: Each definition MUST be unique. Each entity MUST NOT have more than one textual definition (tagged using IAO:0000115). Textual definitions SHOULD be provided for most terms, and for top level terms especially.
+P7) Relations: No criteria seen
+P8) Documentation: Principle in reviewing process.
+P9) Documented Plurality of Users: Ontology developers must demonstrate at least three external users specified within the metadata file.
+P10) Commitment To Collaboration: Ontology developers must document their attempts at an open dialog with OBO Foundry members, for example by attempting to ascertain if there are other possible ontologies in (or overlapping) the domain of interest. 
+P11) Locus of Authority: Email address will be checked to ensure it is for an individual and that it is written in a standard format.
+P12) Naming conventions: Principle in reviewing process.
+P13) Notification of Changes: Notification of changes SHOULD be published prior to a new release version of the Ontology. The period between publishing the changes and the release date must be no less than 7 days but can be longer (based upon agreement between ontology developers and users).
+P16) Maintenance: The developers of the ontology need to include a statement specifying how they are planning to maintain the ontology. We expect that an ontology will be maintained for at least 3 years from the time of acceptance.
+P20) Responsiveness: There is a public issue tracker in the OBO Foundry web site","They have what they called ""Review criteria"". For now only seen for:
+ P14) Maintenance: The Domain Boards need to have a policy specifying how they are planning to maintain their ontologies. There is an expectation that an ontology will be maintained for at least 3 years from the time of review.
+P15) Contributed Ontologies - Use: To pass review, the ontology developers must demonstrate external use. External use may be defined either as organizations not significantly overlapping in personnel with the developers or an independent group that use the ontology.","Mention of ""That being said, the development and monitoring of SAREF lies in ETSI's hands to ensure that high quality standards are met""",Element not published.,"In their github they have published a series of scripts to autimatically check a set of quality criteria: Minimal Compliance Hygiene Tests. These include:
+- No untyped references
+- Crossing domains/ranges
+- Labels and definitions
+- Ontology metadata
+- Ontology imports
+- Special characters
+- Unique labels
+- Circular definitions
+- Object property inverses
+- Use of rdfs:comment
+- Reference to owl:Thing
+- Synonyms as classes 
+- Avoiding cycles
+- Implicit use of ""is"" relationships
+- Disconnected resources
+- Merging different concepts in the same class
+- Use of ""min 1"" cardinality restrictions 
+- Deprecated resources should not be used 
+- Avoid punning 
+- Detect unintented blanks
+- Detect possible performance bottlenecks 
+","Only found the concept ""Rankin/Rank"" to be used: Rank is a quality factor used for simple selection and filtering in cases where there are several statements for a given property. In such cases, you may want to indicate which statement is more important or relevant than other statements. By default, a statement has the rank ""normal"", but you can change this to either ""preferred"" or ""deprecated"". ""deprecated"" rank can be used for statements supported by a reference, but considered incorrect.
+
+",Yes but not found. Only mentioned in the Governance Model report,No,Element not found,Element not found. ,Element not found. ,Element not found. ,Element not found. ,Element not published,Element not published.
+Tools&Resources,"This element was not found in the model. Instead they define one called ""Training"". 
+","- ROBOT
+-  Dead Simple Ontology Design Patterns (DOSDPs) can be used to generate both textual and logical definitions.
+- RO Tracker
+- OntoBee Portal
+- OBO Dashboard page
+- OBO Semantic Engineering Training ","- IAOA Term List
+- Develop Ontologies in Mobi
+- GitHub",https://dl.acm.org/doi/10.1007/978-3-031-47243-5_8,Element not published.,"- Tools and techniques for producing conceptual model: UML diagram, mind maps, and other high-level view-oriented representations.
+- The implementation of an ontology can include additional activities such as the creation of visualizations, documentation, etc. ","They have a specific web page with a collection of tools and resources organized in categories:
+- Edit items
+- Query data
+- Enhance user interface
+- Visualize data
+- List properties
+- Lexicographical data
+- For programmers
+- Non-Wikidata",Promote the reuse of existing tools,"Yes, use of GitHub",Yes,Lot of resources and training material on how to reuse and share vocabularies: https://vocabulaires-ouverts.inrae.fr/rendre-son-vocabulaire-plus-fair/ ,Element not found,Element not found. ,Element not found. ,Element not defined,Element not defined
