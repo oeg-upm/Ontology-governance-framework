@@ -101,26 +101,18 @@ The repository includes documentation for two anonymised case studies in which t
 
 Each case study includes materials produced or adapted during the application of the Ontology Governance Framework, such as:
 
-- governance mechanisms selected or defined for the case study;
-- initial questionnaires used to collect information about the governance context;
-- lifecycle, roles, and resources diagrams;
-- RACI matrices linking lifecycle activities with roles and responsibilities.
+* governance mechanisms selected or defined for the case study;
+* initial questionnaires used to collect information about the governance context;
 
----
+* lifecycle, roles, and resources diagrams;
+* RACI matrices linking lifecycle activities with roles and responsibilities
 
-
-
-## Contribution 
+# Contribution
 
 If you wish to contribute to the improvement of the framework, feel free to open an issue or start a discussion in the repository.
 
 We welcome feedback and collaboration from the community!
 
----
-
-
-
 ## License
 
-This project is licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
-You are free to use, modify, and distribute the contents, provided that proper attribution is maintained and the license terms are respected.
+This project is licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).You are free to use, modify, and distribute the contents, provided that proper attribution is maintained and the license terms are respected.
