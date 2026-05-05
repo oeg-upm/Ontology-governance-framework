@@ -11,7 +11,7 @@ The framework is composed of four main components:
 1. **Governance Mechanisms**
 2. **Ontology Lifecycle**
 3. **Roles and Responsibilities**
-4. Resources
+4. **Resources**
 
 Together, these components support the definition of governance models adapted to the needs, maturity level, organisational context, and available resources of each ontology project.
 
@@ -72,6 +72,8 @@ The definition of roles and responsibilities supports coordination within ontolo
 
 ---
 
+
+
 ## Included materials
 
 This repository includes a set of materials that support the application and adaptation of the Ontology Governance Framework.
@@ -103,15 +105,67 @@ Each case study includes materials produced or adapted during the application of
 
 * governance mechanisms selected or defined for the case study;
 * initial questionnaires used to collect information about the governance context;
-
 * lifecycle, roles, and resources diagrams;
 * RACI matrices linking lifecycle activities with roles and responsibilities
+
+---
+
+
+
+## Reporting issues
+
+Issues can be used to:
+
+- report errors or inconsistencies in the framework;
+- suggest improvements to the governance mechanisms;
+- propose new roles, lifecycle activities, or resources;
+- discuss the application of the framework in new contexts;
+- request clarifications or additional documentation.
+
+When opening an issue, please include:
+
+- a clear and descriptive title;
+- a short explanation of the problem or suggestion;
+- the file or section affected, if applicable;
+- any relevant example or context.
+
+---
 
 # Contribution
 
 If you wish to contribute to the improvement of the framework, feel free to open an issue or start a discussion in the repository.
 
 We welcome feedback and collaboration from the community!
+
+---
+
+
+
+## Citation
+
+If you use or refer to the Ontology Governance Framework, please cite this repository as follows:
+
+```bibtex
+@misc{ontology_governance_framework,
+  title        = {Ontology Governance Framework},
+  author       = {Sanchez-Gonzalez, Lucia and Poveda-Villalon, Maria and Corcho, Oscar},
+  year         = {2026},
+  month        = may,
+  howpublished = {\url{https://github.com/oeg-upm/Ontology-governance-framework}},
+  note         = {GitHub repository}
+}
+```
+
+---
+
+
+## Authors
+
+- [Lucía Sánchez González](https://github.com/LuciaSG99)
+- [María Poveda Villalón](https://github.com/mariapoveda)
+- [Oscar Corcho](https://github.com/ocorcho)
+
+---
 
 ## License
 
